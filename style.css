@@ -1,0 +1,433 @@
+/* ============================================
+   1. RESET / GLOBAL
+   ============================================ */
+
+/* Reset universal: remove margens e paddings padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define estilos globais para o body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Container: classe reutilizável para centralizar conteúdo */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ============================================
+   2. LAYOUT (Flexbox / Grid)
+   ============================================ */
+
+/* Header: flex para alinhar logo e navegação horizontalmente */
+.header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+/* Navegação: flex para alinhar itens horizontalmente */
+.nav-lista {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Main: estrutura principal da página */
+.main {
+    flex-grow: 1;
+}
+
+/* Hero: seção de introdução com layout centralizado */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Sobre: grid com 3 colunas para os cards */
+.sobre-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Projetos: grid com 3 colunas para os projeto-cards */
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Contato: flex para alinhar botões horizontalmente */
+.contato-info {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* ============================================
+   3. ESPAÇAMENTO (Margin / Padding)
+   ============================================ */
+
+/* Seções: padding para espaço interno */
+.hero,
+.sobre,
+.projetos,
+.contato {
+    padding: 80px 0;
+}
+
+/* Títulos de seção: margin para separação */
+.secao-titulo {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Cards: padding para espaço interno */
+.card,
+.projeto-card {
+    padding: 30px;
+}
+
+/* Projeto info: padding para espaço interno */
+.projeto-info {
+    padding: 20px;
+}
+
+/* Botões: padding para tamanho adequado */
+.botao {
+    padding: 12px 30px;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* Links de navegação: padding para área clicável maior */
+.nav-link {
+    padding: 5px 10px;
+}
+
+/* Footer: padding para espaço interno */
+.footer {
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+/* ============================================
+   4. TIPOGRAFIA (Fonts / Colors)
+   ============================================ */
+
+/* Títulos principais */
+h1, h2, h3 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Título do hero */
+.hero-titulo {
+    font-size: 3.5em;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo do hero */
+.hero-subtitulo {
+    font-size: 1.5em;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Descrição do hero */
+.hero-descricao {
+    font-size: 1.1em;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+}
+
+/* Título de seção */
+.secao-titulo {
+    font-size: 2.5em;
+    color: #333;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #667eea;
+}
+
+/* Links de navegação */
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #667eea;
+}
+
+/* Título do card */
+.card-titulo,
+.projeto-titulo {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Texto do card */
+.card-texto,
+.projeto-descricao {
+    font-size: 0.95em;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Descrição do contato */
+.contato-descricao {
+    font-size: 1.1em;
+    color: #666;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
+/* ============================================
+   5. DECORAÇÕES (Borders / Shadows / Backgrounds)
+   ============================================ */
+
+/* Cards: sombra e borda arredondada */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+/* Efeito hover no card */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Ícone do card */
+.card-icone {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+/* Projeto card: sombra e borda arredondada */
+.projeto-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito hover no projeto card */
+.projeto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagem do projeto: placeholder com cores diferentes */
+.projeto-imagem {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.projeto-imagem-1 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.projeto-imagem-2 {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.projeto-imagem-3 {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* Tags dos projetos */
+.projeto-tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+}
+
+/* Botões */
+.botao {
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* Botão primário */
+.botao-primario {
+    background-color: #667eea;
+    color: white;
+}
+
+.botao-primario:hover {
+    background-color: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(102, 126, 234, 0.4);
+}
+
+/* Botão secundário */
+.botao-secundario {
+    background-color: transparent;
+    color: #667eea;
+    border: 2px solid #667eea;
+}
+
+.botao-secundario:hover {
+    background-color: #667eea;
+    color: white;
+}
+
+/* Seção sobre: fundo branco */
+.sobre {
+    background-color: white;
+}
+
+/* Seção projetos: fundo cinza claro */
+.projetos {
+    background-color: #f9f9f9;
+}
+
+/* Seção contato: fundo com gradiente */
+.contato {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.contato .secao-titulo {
+    color: white;
+}
+
+.contato-descricao {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ============================================
+   RESPONSIVIDADE (Media Queries)
+   ============================================ */
+
+/* Para tablets e telas menores */
+@media (max-width: 768px) {
+    /* Navegação em coluna */
+    .nav-lista {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Título do hero menor */
+    .hero-titulo {
+        font-size: 2.5em;
+    }
+
+    /* Seção título menor */
+    .secao-titulo {
+        font-size: 2em;
+    }
+
+    /* Botões em coluna */
+    .contato-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botao {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Para celulares pequenos */
+@media (max-width: 480px) {
+    /* Container com menos padding */
+    .container {
+        padding: 0 10px;
+    }
+
+    /* Título do hero bem menor */
+    .hero-titulo {
+        font-size: 1.8em;
+    }
+
+    /* Padding das seções reduzido */
+    .hero,
+    .sobre,
+    .projetos,
+    .contato {
+        padding: 40px 0;
+    }
+
+    /* Grid com 1 coluna */
+    .sobre-grid,
+    .projetos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Card com menos padding */
+    .card,
+    .projeto-card {
+        padding: 20px;
+    }
+}

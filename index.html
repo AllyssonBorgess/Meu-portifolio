@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags: informações sobre a página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Silva - Desenvolvedor Web</title>
+    
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER: Cabeçalho com navegação -->
+    <!-- Função: Apresentar o logo/nome e menu de navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Allysson Borges</div>
+            <nav class="nav">
+                <ul class="nav-lista">
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN: Conteúdo principal da página -->
+    <main class="main">
+        
+        <!-- SEÇÃO 1: Hero (Introdução) -->
+        <!-- Função: Primeira impressão, apresentação principal com chamada para ação -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-conteudo">
+                    <h1 class="hero-titulo">Olá! Allysson Borges</h1>
+                    <p class="hero-subtitulo">Desenvolvedor Web Full Stack com 5 anos de experiência</p>
+                    <p class="hero-descricao">
+                        Especializado em criar sites modernos, responsivos e de alta performance. 
+                        Vamos transformar suas ideias em realidade digital!
+                    </p>
+                    <a href="#contato" class="botao botao-primario">Entre em Contato</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: Sobre -->
+        <!-- Função: Apresentar mais informações sobre a pessoa/empresa -->
+        <section id="sobre" class="sobre">
+            <div class="container">
+                <h2 class="secao-titulo">Sobre Mim</h2>
+                <div class="sobre-grid">
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <div class="card-icone">💻</div>
+                        <h3 class="card-titulo">Desenvolvimento</h3>
+                        <p class="card-texto">
+                            Crio sites e aplicações web usando as tecnologias mais modernas 
+                            como React, JavaScript e CSS3.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <div class="card-icone">🎨</div>
+                        <h3 class="card-titulo">Design</h3>
+                        <p class="card-texto">
+                            Preocupado com a experiência do usuário, crio interfaces 
+                            intuitivas e visualmente atraentes.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <div class="card-icone">⚡</div>
+                        <h3 class="card-titulo">Performance</h3>
+                        <p class="card-texto">
+                            Otimizo sites para carregar rapidamente, melhorando a experiência 
+                            e o ranking nos buscadores.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: Projetos -->
+        <!-- Função: Mostrar portfólio de trabalhos realizados -->
+        <section id="projetos" class="projetos">
+            <div class="container">
+                <h2 class="secao-titulo">Meus Projetos</h2>
+                <div class="projetos-grid">
+                    <!-- Projeto 1 -->
+                    <div class="projeto-card">
+                        <div class="projeto-imagem projeto-imagem-1"></div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">E-commerce de Moda</h3>
+                            <p class="projeto-descricao">
+                                Plataforma de vendas online com carrinho, pagamento e painel administrativo.
+                            </p>
+                            <div class="projeto-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 2 -->
+                    <div class="projeto-card">
+                        <div class="projeto-imagem projeto-imagem-2"></div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">App de Tarefas</h3>
+                            <p class="projeto-descricao">
+                                Aplicação web para gerenciar tarefas com sincronização em tempo real.
+                            </p>
+                            <div class="projeto-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 3 -->
+                    <div class="projeto-card">
+                        <div class="projeto-imagem projeto-imagem-3"></div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">Blog Pessoal</h3>
+                            <p class="projeto-descricao">
+                                Blog com artigos sobre desenvolvimento web, SEO e boas práticas.
+                            </p>
+                            <div class="projeto-tags">
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: Contato -->
+        <!-- Função: Fornecer forma de contato e chamada para ação final -->
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2 class="secao-titulo">Vamos Conversar?</h2>
+                <p class="contato-descricao">
+                    Estou sempre aberto a novas oportunidades e projetos interessantes. 
+                    Entre em contato comigo!
+                </p>
+                <div class="contato-info">
+                    <a href="mailto:joao@exemplo.com" class="botao botao-primario">Email</a>
+                    <a href="https://linkedin.com" class="botao botao-secundario">LinkedIn</a>
+                    <a href="https://github.com" class="botao botao-secundario">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Rodapé -->
+    <!-- Função: Informações finais, copyright, links adicionais -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Allysson Borges. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="portifolio.js"></script>
+
+</body>
+</html>
